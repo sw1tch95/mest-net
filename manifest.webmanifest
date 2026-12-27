@@ -1,0 +1,9 @@
+{
+  "name": "Мест нет",
+  "short_name": "Мест нет",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#4a0f2a",
+  "theme_color": "#4a0f2a",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
